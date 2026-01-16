@@ -1,0 +1,171 @@
+.navbar{
+    height: 80px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;   
+    padding: 0 30px;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    border-bottom: 1px solid #ddd;
+}
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1; 
+}
+
+.nav-left img {
+  height: 40px;
+}
+
+.nav-left span {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.search-bar {
+  display: flex;
+  flex: 2; 
+  max-width: 500px;
+  margin: 0 20px;
+  background: #f4f4f4;
+  border-radius: 5px;
+  overflow: hidden;
+  border: 1px solid #ddd;
+}
+
+.search-bar input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  padding: 10px 15px;
+  outline: none;
+}
+
+.search-bar button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 0 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-bar button:hover {
+  background: #0056b3;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  flex: 1;
+  justify-content: flex-end;
+}
+
+.nav-right-links {
+  display: flex;
+  gap: 20px; 
+}
+
+.nav-right-links a {
+  text-decoration: none;
+  color: #555;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-right-links a:hover {
+  color: #007bff;
+}
+
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  position: relative;
+}
+
+.nav-icon, .nav-icons-mobile {
+  font-size: 1.2rem;
+  color: #333;
+  position: relative;
+  text-decoration: none;
+}
+
+.wishlist-badge {
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  background: red;
+  color: white;
+  font-size: 0.7rem;
+  padding: 2px 6px;
+  border-radius: 50%;
+}
+.search-bar input:focus{
+    outline: none;
+    border: 2px solid #4b4b4b;
+    box-shadow: 0 0 6px rgba(75, 159, 245, 0.6);
+}
+
+
+.search-bar button:hover{
+    background-color: #4b9ff5;
+    cursor: pointer;
+    transform: scale(1.05);
+}
+
+.search-bar input{
+    padding: 8px;
+    border-width: 60px;
+    border-radius: 3px;
+    border: 1px solid #ccc;
+    transition: all 0.3s ease;
+    
+}
+.search-bar ::placeholder {
+    color: #888;
+    transition: all 0.3 ;
+}
+.search-bar :focus::placeholder{
+    color: transparent;
+}
+
+.status-dot {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 8px;
+  height: 8px;
+  background: #28a745;
+  border-radius: 50%;
+  border: 1px solid white;
+}
+
+.mobile-menu-icon {
+  display: none;
+  font-size: 1.5rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 968px) {
+  .nav-right-links {
+    display: none; 
+  }
+
+  .mobile-menu-icon {
+    display: block;
+  }
+
+  .search-bar {
+    margin: 0 10px;
+  }
+}

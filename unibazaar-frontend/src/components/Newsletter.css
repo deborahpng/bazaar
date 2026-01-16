@@ -1,0 +1,85 @@
+.newsletter-section {
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #000, #222);
+  display: flex;
+  justify-content: center;
+}
+
+.newsletter-box {
+  max-width: 700px;
+  width: 100%;
+  text-align: center;
+  color: white;
+}
+
+.newsletter-box h2 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+  font-family: 'Arial', 'Helvetica Neue', sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+.newsletter-box p {
+  font-size: 1rem;
+  opacity: 0.9;
+  margin-bottom: 25px;
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.newsletter-form input {
+  padding: 14px;
+  border-radius: 8px;
+  border: none;
+  width: 60%;
+  outline: none;
+}
+
+.newsletter-form button {
+  padding: 14px 22px;
+  border-radius: 8px;
+  border: none;
+  background: #ff5a5f;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.newsletter-form button:hover {
+  background: #e64b50;
+}
+
+@media (max-width: 768px) {
+  .newsletter-form {
+    flex-direction: column;
+  }
+.newsletter-form input {
+    width: 100%;
+  }
+}
+.newsletter-success {
+  animation: fadeIn 0.5s ease-in;
+  text-align: center;
+}
+
+.newsletter-success h2 {
+  color: #2ed573;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: #777;
+  text-decoration: underline;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

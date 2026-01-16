@@ -1,0 +1,108 @@
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+  background-color:#f0f8ff;
+  padding: 20px;
+}
+
+.auth-card {
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+forgot-password-link{
+  text-align: right;
+  font-size: 25px;
+  color: #666;
+  cursor: pointer;
+}
+.helper-text{
+  color: #666;
+  margin-bottom: 20px;
+}
+.auth-card h2 {
+  margin-bottom: 10px;
+  color: #333;
+  font-size: 1.8rem;
+}
+
+.auth-card p {
+  color: #777;
+  margin-bottom: 30px;
+}
+
+.form-group {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #555;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+.form-group input:focus {
+  border-color: #2ed573;
+  box-shadow: 0 0 0 2px rgba(46, 213, 115, 0.1);
+}
+
+.auth-btn {
+  width: 100%;
+  padding: 14px;
+  background-color: #2ed573;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-top: 10px;
+}
+
+.auth-btn:hover {
+  background-color: #26af5f;
+}
+
+.toggle-text {
+  margin-top: 25px;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.toggle-text span {
+  color: #2ed573;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: underline;
+  margin-left: 5px;
+}
+
+.toggle-text span:hover {
+  color: #26af5f;
+}
+
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 25px;
+  }
+}
